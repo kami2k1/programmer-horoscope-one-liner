@@ -9,6 +9,9 @@ import os
 
 LINE = "The stars say today you will finally tell standup you have no blockers \u2014 and mean it, for exactly eleven minutes."
 
+# The gate allows 1 to 159 characters of UTF-8 text, not only whitespace.
+assert 1 <= len(LINE) <= 159 and LINE.strip(), "horoscope line fails the gate"
+
 OUTPUT_PATH = "/output/entry.txt"
 
 
